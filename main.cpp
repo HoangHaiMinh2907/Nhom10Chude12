@@ -1,5 +1,4 @@
-// Branch main: menu va ham main, include cac module theo thu tu phu thuoc.
-// Bien dich duy nhat file nay: g++ main.cpp -o benhvien
+
 #include <iostream>
 #include <string>
 #include <vector>
