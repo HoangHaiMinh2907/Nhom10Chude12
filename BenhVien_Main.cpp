@@ -1,4 +1,4 @@
-#include "KhoaDieuTri.h"
+#include "KhoaDieuTrimoi.h"
 #include <iostream>
 #include <string>
 
